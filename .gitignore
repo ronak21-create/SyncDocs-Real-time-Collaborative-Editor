@@ -1,0 +1,13 @@
+# Global ignores
+node_modules/
+.vscode/
+.idea/
+.DS_Store
+*.log
+
+# Subfolder ignores
+collab-editor-backend/.env
+collab-editor-frontend/.env
+collab-editor-frontend/.env.*
+collab-editor-frontend/dist/
+collab-editor-backend/dist/
